@@ -25,7 +25,8 @@ Se dará a conocer que se querrá lograr con administrar ello, la capacidad de r
 •	Implementar una vista minimalista, ágil y factible para que el usuario pueda tener una facilidad del uso de este.
 
 
-# Recursos a útilizar
+## Recursos a utilizar
+
 •	Visual studio code
 •	SQLserver
 •	Css
