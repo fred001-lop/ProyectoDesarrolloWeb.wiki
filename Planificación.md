@@ -20,9 +20,10 @@ El rango que se quiere alcanzar, es ejecutar una pagina la cual esta pueda ser u
 Se dará a conocer que se querrá lograr con administrar ello, la capacidad de realizar diferentes acciones al usuario, con resultados que podrán conseguirse en poco tiempo, y con una optimización de equipo favorables.
 
 ## Objetivos Generales
-•	Dar diferentes ejecuciones a los usuarios, los cuales puedan tener un servicio óptimo. 
 
-•	Implementar una vista minimalista, ágil y factible para que el usuario pueda tener una facilidad del uso de este.
+* Dar diferentes ejecuciones a los usuarios, los cuales puedan tener un servicio óptimo. 
+
+* Implementar una vista minimalista, ágil y factible para que el usuario pueda tener una facilidad del uso de este.
 
 
 ## Recursos a utilizar
