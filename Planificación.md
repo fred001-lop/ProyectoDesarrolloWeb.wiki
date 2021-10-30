@@ -27,8 +27,8 @@ Se dará a conocer que se querrá lograr con administrar ello, la capacidad de r
 
 ## Recursos a utilizar
 
-•	Visual studio code
-•	SQLserver
-•	Css
-•	Php
-•	Javascript
+* Visual studio code
+* SQLserver
+* Css
+* Php
+* Javascript
